@@ -1,10 +1,12 @@
 # Proof-by-Diff Kata
 
+**Documents, English · Português · Français:** [Project brief](proof-by-diff-kata-dec-2026.pdf) · [User manual](docs/proof-by-diff-kata-manual-dec-2026.pdf) · [Quick guide](docs/proof-by-diff-kata-quick-guide-dec-2026.pdf)
+
 **Four small reliability and security katas where a test must fail on the broken code and pass on the fixed code.**
 
 [![CI](https://github.com/lucianodias-eng-suncode/proof-by-diff-kata/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/proof-by-diff-kata/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/proof-by-diff-kata/releases/latest/download/proof-by-diff-kata.zip) · **[User guide](docs/USER-GUIDE.md)** · [Repository brief (PDF)](proof-by-diff-kata-dec-2026.pdf)
+> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/proof-by-diff-kata/releases/latest/download/proof-by-diff-kata.zip) · **[User guide](docs/USER-GUIDE.md)**
 
 ## Overview
 
